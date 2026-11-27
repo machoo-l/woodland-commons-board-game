@@ -1,0 +1,1 @@
+export default {content:["./index.html","./src/**/*.{js,jsx}"],theme:{extend:{colors:{forest:"#243b2b",moss:"#78936b",cream:"#f4efdf",bark:"#8a6547",sun:"#e7b65d"}},},plugins:[]};
